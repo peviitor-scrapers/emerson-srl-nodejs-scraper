@@ -14,7 +14,7 @@
 
 ## Current Job Listings (48)
 
-_Generated: 2026-12-16T01:51:19.849Z_
+_Generated: 2026-12-16T16:39:02.710Z_
 
 ### Business Development Manager STO, Central South East Europe
 
