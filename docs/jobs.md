@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. EMERSON, NR.4 |
 | Website | [https://www.emerson.com](https://www.emerson.com) |
 | Careers | [https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-02 |
 
 ## Current Job Listings (42)
 
-_Generated: 2026-12-31T13:50:28.202Z_
+_Generated: 2027-01-02T12:57:19.997Z_
 
 ### Inside Sales Specialist with French
 
